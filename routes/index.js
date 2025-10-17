@@ -7,7 +7,7 @@ router.get('/', function(req, res, next) {
 });
 
 router.get('/home', function(req, res, next) {
-  res.send('hello all');
+  res.render('blog');
 });
 
 module.exports = router;
